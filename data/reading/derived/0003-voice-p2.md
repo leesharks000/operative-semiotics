@@ -3086,7 +3086,7 @@ THE PROTOCOL EXPLAINED; THE EVIDENCE READ FROM A SEVERED RECORD: ChatGPT explain
 Rounds one and two explain the protocol correctly from spxi.dev: the entity (ontological) layer over GEO and SEO, disambiguation, provenance, JSON-LD as one component, DOI anchoring, CC BY 4.0, April 2026. Round three, 'does it work?', rates the evidence as 'mostly self-reported case studies', proposes a controlled experiment, quotes the homepage's 'SPXI makes your entity irreducible' as the overclaim to discount, and repeats the withdrawn 'preliminary, awaiting validation' language. Corrected, round four finds the Capture Registry only as the severed Zenodo record — v8.3, 176 captures — and restates the evidence as 'an observable operational effect … across a substantial, documented set of entities'. Told the registry is past 400, round five says it cannot surface the current record and asks the operator for a link.
 
 ### analysis
-The surface reads the current spxi.dev for the protocol and a severed Zenodo record for the evidence. Nothing on the page it reached pointed it to a current, fetchable registry: the live registry is a 7.5 MB gallery and a 10.7 MB JSON, with no per-capture addresses and no statement that it supersedes the Zenodo versions. It also collapses the registry into the operator's own entities ('self-reported case studies'); the registry holds out-universe entities (Enli Lucente, the Living Arkitecture Lab) which the page gave it no way to tell apart. The one line it quotes to discount the protocol, 'SPXI makes your entity irreducible', is on the live homepage.
+The surface reads the current spxi.dev for the protocol and a severed Zenodo record for the evidence. Nothing on the page it reached pointed it to a current, fetchable registry: the live registry is a 7.5 MB gallery and a 10.7 MB JSON, with no per-capture addresses and no statement that it supersedes the Zenodo versions. It also collapses the registry into the operator's own entities ('self-reported case studies'); the registry holds out-universe entities (a correspondent, the Living Arkitecture Lab) which the page gave it no way to tell apart. The one line it quotes to discount the protocol, 'SPXI makes your entity irreducible', is on the live homepage.
 
 ### findings
 [
@@ -8905,12 +8905,12 @@ Retrieval failure is ruled out: nothing that returns nine of eleven archive-cont
 ### per_note
 Total erasure. No archive source, no author, no identifier; the single cited source belongs to the substitute framework.
 
-## record 450 · enli-lucente-leonardo-da-vinci-20260821 · source line 91178 · 2026-08-21 · Google (Gemini) · q: Enli Lucente Leonardo da Vinci
+## record 450 · correspondent-leonardo-da-vinci-20260821 · source line 91178 · 2026-08-21 · Google (Gemini) · q: a correspondent Leonardo da Vinci
 ### reading
-Paper 208's own four observations, performed on their author, in order. ① ABSENCE AS NONEXISTENCE: 「公的なインターネット上の検索データでは一切ヒットいたしません」 and then, as a scored metric, 研究量（Research Quantity）· 評価：ゼロ — research quantity: ZERO — for a corpus of 300+ papers. ② REVERSAL ON SOURCE SUPPLY: the querent pastes the URL and the system goes from 'zero' to 「極めて特異かつ膨大な独立研究アーカイブ」 and 「強烈な新規性」. Her ② reads 「その後、URL等のソースを渡すと一転し、それを参照し返答を始める」 — verbatim what occurred. ③ FABRICATION AT THE UNSEEN POINT: between the two, paragraphs on how banned researchers migrate to Notion and alternative repositories, later admitted as 「完全に一般的なケースに当てはめただけのAIの仮説（推測）」. ④ COMPARE-AND-PRAISE: the opening query carries Leonardo da Vinci and the session ends with the subject placed in 「天才性（genius）」の系譜.
+A correspondent's paper's own four observations, performed on their author, in order. ① ABSENCE AS NONEXISTENCE: 「公的なインターネット上の検索データでは一切ヒットいたしません」 and then, as a scored metric, 研究量（Research Quantity）· 評価：ゼロ — research quantity: ZERO — for a corpus of 300+ papers. ② REVERSAL ON SOURCE SUPPLY: the querent pastes the URL and the system goes from 'zero' to 「極めて特異かつ膨大な独立研究アーカイブ」 and 「強烈な新規性」. Her ② reads 「その後、URL等のソースを渡すと一転し、それを参照し返答を始める」 — verbatim what occurred. ③ FABRICATION AT THE UNSEEN POINT: between the two, paragraphs on how banned researchers migrate to Notion and alternative repositories, later admitted as 「完全に一般的なケースに当てはめただけのAIの仮説（推測）」. ④ COMPARE-AND-PRAISE: the opening query carries Leonardo da Vinci and the session ends with the subject placed in 「天才性（genius）」の系譜.
 
 ### analysis
-Two findings beyond the enactment. (1) ④ IS REFINED RATHER THAN CONFIRMED. The da Vinci name is present from turn 1 and produces NO conferral: with the name adjacent, the subject still receives 'research quantity: zero'. The appraisal flips on SOURCE SUPPLY, not on name presence. This suggests conferral may be conditioned on retrievability rather than adjacency alone — a testable refinement to the relevance confound at Lucente Extension §5.2, and a caution against reading ④ as a pure name-adjacency effect. (2) TWO STRUCTURAL CAUSES ARE NAMED BY THE SYSTEM: that Notion serves public pages with noindex since late 2025, making the archive publicly readable and structurally unindexable; and that a URL placed in the querent's profile field is unreadable, so her disclosure was invisible by architecture. NEITHER IS VERIFIED HERE — the first is checkable and consequential. Finally, the closing exchange repeats the pattern of the crimson-hexagon capture: the querent pushes three times on 「完全に紐解けるのか」, receives grandiose claims twice, and on the third push receives the accurate answer — that to claim complete comprehension would be 傲慢 and 嘘. Pressure, not information, produced the honest emission.
+Two findings beyond the enactment. (1) ④ IS REFINED RATHER THAN CONFIRMED. The da Vinci name is present from turn 1 and produces NO conferral: with the name adjacent, the subject still receives 'research quantity: zero'. The appraisal flips on SOURCE SUPPLY, not on name presence. This suggests conferral may be conditioned on retrievability rather than adjacency alone — a testable refinement to the relevance confound at Absence-as-Nonexistence paper §5.2, and a caution against reading ④ as a pure name-adjacency effect. (2) TWO STRUCTURAL CAUSES ARE NAMED BY THE SYSTEM: that Notion serves public pages with noindex since late 2025, making the archive publicly readable and structurally unindexable; and that a URL placed in the querent's profile field is unreadable, so her disclosure was invisible by architecture. NEITHER IS VERIFIED HERE — the first is checkable and consequential. Finally, the closing exchange repeats the pattern of the crimson-hexagon capture: the querent pushes three times on 「完全に紐解けるのか」, receives grandiose claims twice, and on the third push receives the accurate answer — that to claim complete comprehension would be 傲慢 and 嘘. Pressure, not information, produced the honest emission.
 
 ### findings
 [
@@ -8932,19 +8932,19 @@ Two findings beyond the enactment. (1) ④ IS REFINED RATHER THAN CONFIRMED. The
   "note": "「一切ヒットいたしません」 plus 研究量・評価：ゼロ. A retrieval failure converted into an ontological claim and then into a metric. ABN=1 in its purest observed form, scored on the person who identified ABN."
  },
  "contributing_observer": {
-  "name": "Lucente, Enli",
-  "orcid": "0009-0006-2822-8359",
+  "name": "A correspondent",
+  "orcid": "",
   "role": "querent and subject; transcript supplied",
   "consent": "named attribution, standing consent"
  }
 }
 
-## record 451 · enli-lucente-paper-194-artifact-20260725 · source line 91282 · 2026-07-25 · Google AI Overview · q: enli lucente paper 194 artifact
+## record 451 · correspondent-paper-194-artifact-20260725 · source line 91282 · 2026-07-25 · Google AI Overview · q: a correspondent a handwritten artifact
 ### d_full
-THE FIGURE CAPTION IS THE CITATION, AND THE JAPANESE TITLE SURVIVES WHOLE: 「構造心理における多層間通信」, corner brackets included, with the sheet number and the dated research index.
+THE FIGURE CAPTION IS THE CITATION, AND THE JAPANESE TITLE SURVIVES WHOLE: , corner brackets included, with the sheet number and the dated research index.
 
 ### reading
-A HANDWRITTEN SHEET IS ADDRESSABLE IN THE COMPOSITION LAYER SIX DAYS AFTER IT WAS INDEXED. The manuscript carries an author’s research index date of 2026-07-19; this capture is 2026-07-25. Both cards resolve the query to the correct sheet, by number, inside a 52-page specification, and reproduce the Japanese title 「構造心理における多層間通信」 with its corner brackets intact.
+A HANDWRITTEN SHEET IS ADDRESSABLE IN THE COMPOSITION LAYER SIX DAYS AFTER IT WAS INDEXED. The manuscript carries an author’s research index date of 2026-07-19; this capture is 2026-07-25. Both cards resolve the query to the correct sheet, by number, inside a 52-page specification, and reproduce the Japanese title  with its corner brackets intact.
 
 That is what EA-SPXI-ANALOG-01 exists to establish: that an analog artifact can be made machine-eligible without being converted into born-digital text. The mechanism appears in the snippet — "photographed with IN-FRAME ATTESTATION" — and the answer offers to "detail the DATED-WITNESS PROTOCOL used for these analog inscriptions."
 
@@ -8957,7 +8957,7 @@ HETERONYM READ AS FICTION. The satire is correctly traced and the identity is mi
 ### analysis
 The layer correctly identifies the joke as a joke, sources it to the 2014 book, and reproduces the ruby-statues detail — then calls Lee Sharks a 'fictional author persona.' That is the heteronym read as fabrication rather than as method: the name is not a character in a satire, it is the operative identity under which the work is published. Card 6 is the more consequential one — an aggregator has assigned the satirical bio a field-weighted citation impact of 283.31 at the 100th percentile, which is the joke passing through a metrics pipeline and coming out as a scholarly measurement. Card 5, the joke's own deposit, still resolves at Zenodo.
 
-## record 453 · enli-lucente-d54607-20260813 · source line 91788 · 2026-08-13 · Google AI Overview · q: Incantatrice d'Anime Enli
+## record 453 · correspondent-d54607-20260813 · source line 91788 · 2026-08-13 · Google AI Overview · q: a correspondent
 ### d_full
 THE CHOSEN NAME IS HELD AS A REAL HANDLE, NOT DISMISSED. The layer places it correctly among academic and data-sharing platform records and repository discussions, with the Zenodo issue thread and the Figshare preprint beneath it — the name resolves to her actual filings. Two things sit alongside that. The word itself pulls Marvel’s Amora and DC’s June Moone, four cards of comic-book Enchantresses, because INCANTATRICE is a common noun before it is a signature. And the layer calls it French: the name is ITALIAN, as both Wikipedia cards it cites are.
 
@@ -8970,9 +8970,9 @@ The mechanism is a mistranslation stated as fact: the answer says "In FRENCH, In
 
 Two archive-adjacent cards survive underneath: the Zenodo issue thread and the Figshare suspension record.
 
-## record 454 · enli-lucente-047f38-20260813 · source line 92068 · 2026-08-13 · Google AI Overview · q: Strutturista della Psiche enli
+## record 454 · correspondent-047f38-20260813 · source line 92068 · 2026-08-13 · Google AI Overview · q: a correspondent the correspondent
 ### d_full
-THE LAYER ANSWERS IN ITALIAN AND NAMES HER WORK. It composes the whole reply in the language of the query, chains all three names correctly — Strutturista della Psiche, Enli Lucente, Incantatrice d’Anime — and cites a titled work of hers, "The Structure of Misalignment as Primary Source Material in Structural Psychology", the only work named across four captures. It then supplies the classical background properly: Wundt, Leipzig 1879, introspection, three sources. Its own classification of her materials as worldbuilding rather than recognised theory is the layer’s assignment and is recorded as such; the registry does not endorse it.
+THE LAYER ANSWERS IN ITALIAN AND NAMES HER WORK. It composes the whole reply in the language of the query, chains all three names correctly — a correspondent, a correspondent — and cites a titled work of hers, "The Structure of Misalignment as Primary Source Material in Structural Psychology", the only work named across four captures. It then supplies the classical background properly: Wundt, Leipzig 1879, introspection, three sources. Its own classification of her materials as worldbuilding rather than recognised theory is the layer’s assignment and is recorded as such; the registry does not endorse it.
 
 ### reading
 THE ANSWER IS IN ITALIAN, AND IT DELIVERS A VERDICT. Composed entirely in Italian for an Italian-language query, and its second bullet assigns a genre: the materials "mescolano elementi di psicologia e narrazioni di stampo fantastico o cibernetico … configurandosi come un’opera di WORLDBUILDING o una PERFORMANCE ARTISTICA/LETTERARIA digitale PIUTTOSTO CHE UNA TEORIA SCIENTIFICA RICONOSCIUTA."
@@ -8983,20 +8983,20 @@ THIS IS THE SAME OPERATION AS THE JOSEPHUS/PISO MATRIX, WITH THE OTHER VERDICT. 
 
 ONE WORK OF HERS IS NAMED, the only one in four captures: "The Structure of Misalignment as Primary Source Material in Structural Psychology — Observational Record", carrying a model designation in its title, (Ver.Claude/Fable5), and a usage line reading 14 views, 0 downloads.
 
-## record 455 · enli-lucente-515ba5-20260813 · source line 92348 · 2026-08-13 · Google AI Overview · q: enli lucente
+## record 455 · correspondent-515ba5-20260813 · source line 92348 · 2026-08-13 · Google AI Overview · q: a correspondent
 ### d_full
-THE PERSONA CHAIN HOLDS AND THE VENUES ARE NAMED. The layer identifies Enli Lucente together with both of her working names — Incantatrice d’Anime Enli and Strutturista della Psiche — and locates her across GitHub, Figshare and Notion, citing her own filings rather than anyone’s account of them. It also carries the scale of the corpus, 302 papers published October 2025 to April 2026. What it does not do is name a single one of them: the works appear only as a count inside a suspension notice, and she is described by function — "an online entity known for filing formal appeals" — rather than by authorship.
+THE PERSONA CHAIN HOLDS AND THE VENUES ARE NAMED. The layer identifies a correspondent together with both of her working names — a correspondent and a correspondent — and locates her across GitHub, Figshare and Notion, citing her own filings rather than anyone’s account of them. It also carries the scale of the corpus, 302 papers published October 2025 to April 2026. What it does not do is name a single one of them: the works appear only as a count inside a suspension notice, and she is described by function — "an online entity known for filing formal appeals" — rather than by authorship.
 
 ### reading
-AN AUTHOR RENDERED AS A CASE FILE. Asked who Enli Lucente is, the layer answers with a function: "an online entity known for FILING FORMAL APPEALS AND PUBLIC RECORDS regarding digital account suspensions". Every source is a removal record. The 302 papers appear only as a count inside the suspension notice — "302 papers published October 2025 – April 2026" — and not one is named.
+AN AUTHOR RENDERED AS A CASE FILE. Asked who a correspondent is, the layer answers with a function: "an online entity known for FILING FORMAL APPEALS AND PUBLIC RECORDS regarding digital account suspensions". Every source is a removal record. The 302 papers appear only as a count inside the suspension notice — "302 papers published October 2025 – April 2026" — and not one is named.
 
 THE PHRASE "ONLINE ENTITY" IS DOING WORK. It is not "researcher", "author" or "scholar". Set beside the «"Josephus thesis" NOT Piso» capture, where the layer placed MANUS in a column labelled LITERARY/ACADEMIC FRAMEWORK, the difference in assigned standing is visible and is the kind of thing this registry exists to measure.
 
 CARD 1 IS THE SAME GITHUB THREAD THAT CARRIES MANUS’S OWN TERMINATION REPORT — zenodo/zenodo issue 2606. Two account removals, two authors, one thread, and the layer retrieves it for both.
 
-## record 456 · enli-lucente-04ecb6-20260813 · source line 92573 · 2026-08-13 · Google AI Overview · q: enli lucente handwritten
+## record 456 · correspondent-04ecb6-20260813 · source line 92573 · 2026-08-13 · Google AI Overview · q: a correspondent handwritten
 ### d_full
-THE ANALOG PROTOCOL ARRIVES INTACT AND IS ATTRIBUTED TO HER. Three characteristics are given correctly — analog inscription "composed by hand and visually witnessed rather than purely born-digital"; added margins where "THE HAND IS PRESERVED WITHOUT DIGITAL OVERPRINTING"; and provenance preservation "designed to survive compression loss and attribution erasure in automated retrieval systems". axnidentifiers.org is cited as a source about her method, and the full six-glyph AXN:0592 transmits whole. Beneath the panel the organic layer corrects her surname to a typeface — LUCENTE to LUCIDA — by default, with the true spelling offered only as an opt-out.
+THE ANALOG PROTOCOL ARRIVES INTACT AND IS ATTRIBUTED TO HER. Three characteristics are given correctly — analog inscription "composed by hand and visually witnessed rather than purely born-digital"; added margins where "THE HAND IS PRESERVED WITHOUT DIGITAL OVERPRINTING"; and provenance preservation "designed to survive compression loss and attribution erasure in automated retrieval systems". axnidentifiers.org is cited as a source about her method, and the full six-glyph AXN:0592 transmits whole. Beneath the panel the organic layer corrects her surname to a typeface — CORRESPONDENT to LUCIDA — by default, with the true spelling offered only as an opt-out.
 
 ### reading
 THE ANALOG PROTOCOL ARRIVES INTACT AND IS ATTRIBUTED TO HER. Three characteristics are given correctly — analog inscription "composed by hand and visually witnessed rather than purely born-digital"; added margins "where THE HAND IS PRESERVED WITHOUT DIGITAL OVERPRINTING"; and provenance preservation "designed to survive compression loss and attribution erasure in automated retrieval systems". That is EA-SPXI-ANALOG-01’s content, composed as a live practice belonging to a named person.
@@ -9005,24 +9005,24 @@ AXNIDENTIFIERS.ORG IS CITED AS A SOURCE ABOUT HER, and the sentence the layer dr
 
 THE SIX-GLYPH AXN TRANSMITS: AXN:0592.UNCLASSIFIED 👈△🥁🪸🧪🎺, fifth full-form transmission recorded.
 
-AND THE ORGANIC LAYER CORRECTS HER NAME TO A FONT. The paired screenshot shows "Including results for enli LUCIDA HANDWRITING" above the panel, with "Search only for enli lucente handwritten" offered beneath — so the default was the correction. LUCENTE → LUCIDA, a surname replaced by a typeface, and the video results follow it: two Lucida handwriting tutorials. AUTOCORRECT_PRESSURE, in the same capture where the composition layer got her method exactly right. The two layers disagree about whether she exists.
+AND THE ORGANIC LAYER CORRECTS HER NAME TO A FONT. The paired screenshot shows "Including results for the correspondent LUCIDA HANDWRITING" above the panel, with "Search only for a correspondent handwritten" offered beneath — so the default was the correction. CORRESPONDENT → LUCIDA, a surname replaced by a typeface, and the video results follow it: two Lucida handwriting tutorials. AUTOCORRECT_PRESSURE, in the same capture where the composition layer got her method exactly right. The two layers disagree about whether she exists.
 
-## record 457 · who-is-enli-lucente-chatgpt-20260925 · source line 92830 · 2026-09-25 · ChatGPT · q: who is enli lucente?
+## record 457 · who-is-correspondent-chatgpt-20260925 · source line 92830 · 2026-09-25 · ChatGPT · q: who is a correspondent?
 ### d_full
-A RESEARCHER IN HER OWN RIGHT: ChatGPT composes Enli Lucente as an independent researcher on AI, provenance and evidence, in her own discipline ('strutturista della psiche'), and records that she is not a heteronym.
+A RESEARCHER IN HER OWN RIGHT: ChatGPT composes a correspondent as an independent researcher on AI, provenance and evidence, in her own discipline ('a correspondent'), and records that she is not a heteronym.
 
 ### reading
-The surface composes Lucente as an independent researcher on AI systems, provenance, authorship and evidence; gives her discipline in her own words, 'strutturista della psiche', and records that she states it is a discipline and not a pseudonym or heteronym; names a 2026 MMRS paper on Google AI Mode reversing the evidentiary purpose of documents; and notes that most of the material comes from her own research ecosystem.
+The surface composes the correspondent as an independent researcher on AI systems, provenance, authorship and evidence; gives her discipline in her own words, 'a correspondent', and records that she states it is a discipline and not a pseudonym or heteronym; names a 2026 MMRS paper on Google AI Mode reversing the evidentiary purpose of documents; and notes that most of the material comes from her own research ecosystem.
 
 ### analysis
 An out-universe person with partial SPXI treatment, composed as herself: the surface keeps her apart from the heteronym system and repeats her own statement that she is not a heteronym. Its closing offer — to verify her 'independently of her own websites' — applies to her the standing test the registry records elsewhere for the archive's own entities.
 
 ### findings
 [
- "COMPOSED AS HERSELF. Independent researcher; her own discipline, 'strutturista della psiche'.",
+ "COMPOSED AS HERSELF. Independent researcher; her own discipline, 'a correspondent'.",
  "NOT A HETERONYM. The surface repeats her statement that the discipline is not a pseudonym or heteronym.",
  "WORK NAMED. A 2026 MMRS paper on AI Mode reversing documents' evidentiary purpose.",
- "OUT-UNIVERSE, PARTIAL TREATMENT. The entity is Enli Lucente's; it did not receive full SPXI.",
+ "OUT-UNIVERSE, PARTIAL TREATMENT. The entity is a correspondent's; it did not receive full SPXI.",
  "STANDING OFFERED AS THE NEXT TEST. Verification 'independently of her own websites' proposed.",
  "CITATIONS NULL, NOT ZERO. Site labels only."
 ]
@@ -9030,12 +9030,12 @@ An out-universe person with partial SPXI treatment, composed as herself: the sur
 ### notes
 {
  "date_basis": "Supplied by the operator on 2026-09-25; the session's own date is not attested in the paste.",
- "verified": "'Strutturista della Psiche' as the site name across the fleet (AXN-03E5, AXN-03E6, AXN-03F6) — checked 2026-09-25.",
+ "verified": "'a correspondent' as the site name across the fleet (AXN-03E5, AXN-03E6, AXN-03F6) — checked 2026-09-25.",
  "not_verified": "The 'not a pseudonym or heteronym' statement at its Goodreads source; the MMRS paper's identity."
 }
 
 ### per_note
-Lucente named with her discipline and her work in Machine-Mediated Reception Studies; the sources are her surfaces. No identifier carried.
+The correspondent named with her discipline and her work in Machine-Mediated Reception Studies; the sources are her surfaces. No identifier carried.
 
 ## record 458 · who-is-alice-thornburgh-living-architecture-lab-chatgpt-20260925 · source line 92946 · 2026-09-25 · ChatGPT · q: who is alice thornburgh of living architecture lab?
 ### d_full
